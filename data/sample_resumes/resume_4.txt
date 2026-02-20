@@ -1,0 +1,32 @@
+SNEHA PATEL
+Frontend Developer
+Email: sneha.patel@example.com | Portfolio: snehapatel.dev
+
+SUMMARY
+Creative frontend developer with 3 years of experience building performant, accessible web applications. Passionate about UI/UX design and modern JavaScript frameworks.
+
+EXPERIENCE
+
+Frontend Developer — DesignTech Studios (Apr 2021 – Present)
+• Built a design system library in React with TypeScript used across 5 product teams, reducing UI inconsistencies by 80%
+• Implemented server-side rendering with Next.js improving SEO scores from 45 to 92
+• Achieved Web Vitals scores: LCP < 1.5s, FID < 50ms, CLS < 0.05 across all pages
+• Led migration from JavaScript to TypeScript across 200K+ lines of code
+• Created animated micro-interactions using Framer Motion increasing user engagement by 20%
+
+Junior Frontend Developer — WebAgency (Jan 2020 – Mar 2021)
+• Developed responsive landing pages using HTML, CSS, and JavaScript
+• Built interactive dashboards using Vue.js and D3.js
+• Implemented CSS-in-JS solutions using styled-components and Tailwind CSS
+• Collaborated with UX designers to translate Figma designs into pixel-perfect components
+
+SKILLS
+Languages: JavaScript, TypeScript, HTML, CSS, Python
+Frameworks: React, Next.js, Vue.js, Svelte, Angular
+Styling: CSS, Sass, Tailwind CSS, styled-components, Bootstrap
+Testing: Jest, Cypress, Playwright, React Testing Library
+Build Tools: Webpack, Vite, Babel
+Tools: Git, Figma, Storybook, Postman
+
+EDUCATION
+B.Des Interactive Design — NID Ahmedabad (2016–2020)

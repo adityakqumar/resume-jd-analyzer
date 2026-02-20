@@ -1,0 +1,34 @@
+VIKRAM REDDY
+Backend Engineer
+Email: vikram.reddy@example.com | GitHub: github.com/vikramreddy
+
+SUMMARY
+Backend engineer with 4+ years building high-performance distributed systems. Expert in Java, Spring Boot, and event-driven architectures. Experienced with database optimization and system design.
+
+EXPERIENCE
+
+Senior Backend Engineer — FinTech Solutions (Jun 2021 – Present)
+• Designed event-driven payment processing system using Kafka and Spring Boot handling 100K+ transactions/day
+• Optimized PostgreSQL queries reducing average response time from 800ms to 120ms through indexing and query restructuring
+• Built gRPC-based microservices reducing inter-service latency by 45% compared to REST
+• Implemented distributed caching with Redis reducing database load by 55%
+• Led migration from monolith to microservices architecture for 3 core services
+
+Backend Developer — E-Commerce Corp (Jul 2019 – May 2021)
+• Developed RESTful APIs using Spring Boot serving 200K+ concurrent users
+• Implemented Elasticsearch for product search with auto-complete and fuzzy matching
+• Built order management system with saga pattern for distributed transactions
+• Created database migration strategy for MySQL to PostgreSQL with zero downtime
+
+SKILLS
+Languages: Java, Python, Go, SQL
+Frameworks: Spring Boot, Spring Cloud, Hibernate
+Databases: PostgreSQL, MySQL, Redis, Elasticsearch, MongoDB, Cassandra
+Messaging: Apache Kafka, RabbitMQ
+Cloud: AWS, Docker, Kubernetes
+API: REST, gRPC, GraphQL
+Tools: Git, Maven, Gradle, Jenkins, Datadog
+
+EDUCATION
+M.Tech Software Engineering — IIIT Hyderabad (2017–2019)
+B.Tech CSE — VIT Vellore (2013–2017)

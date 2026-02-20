@@ -1,0 +1,26 @@
+Senior Frontend Engineer — DesignForward
+
+About the Role:
+Lead frontend development for our SaaS platform. Build beautiful, accessible, and performant user interfaces.
+
+Requirements:
+• 4+ years of frontend development experience
+• Expert in React and TypeScript
+• Experience with Next.js (SSR/SSG/ISR)
+• Strong foundation in HTML, CSS, and responsive design
+• Experience with state management (Redux, Zustand, Context API)
+• Knowledge of CSS-in-JS solutions (styled-components, Emotion) or Tailwind CSS
+• Experience with testing frameworks (Jest, Cypress, Playwright)
+• Understanding of Web Accessibility (WCAG) standards
+• Performance optimization experience (Core Web Vitals)
+• Experience with build tools (Webpack, Vite)
+• Familiarity with design tools (Figma)
+
+Nice to Have:
+• Experience with Vue.js or Svelte
+• Knowledge of animation libraries (Framer Motion, GSAP)
+• GraphQL experience (Apollo Client)
+• Experience with Storybook component development
+• Backend experience (Node.js, Python)
+
+Tech Stack: React, TypeScript, Next.js, Tailwind CSS, Jest, Cypress, Playwright, Webpack, Vite, Figma

@@ -1,0 +1,25 @@
+Cloud DevOps Engineer — ScaleUp Technologies
+
+About the Role:
+We need a DevOps engineer to manage and scale our cloud infrastructure. You'll work on automation, monitoring, and ensuring high availability of our platform.
+
+Requirements:
+• 3+ years of DevOps/SRE experience
+• Expert-level AWS knowledge (EC2, ECS, EKS, Lambda, S3, RDS, CloudFormation)
+• Strong experience with Docker and Kubernetes
+• Proficiency in Infrastructure as Code (Terraform, Ansible)
+• Experience building CI/CD pipelines (Jenkins, GitLab CI, GitHub Actions)
+• Strong Linux administration skills
+• Experience with monitoring and alerting (Prometheus, Grafana, Datadog)
+• Scripting skills in Python and Bash
+• Understanding of networking, security, and compliance
+• Experience with log management (ELK Stack or equivalent)
+
+Nice to Have:
+• GCP or Azure experience
+• Service mesh experience (Istio, Linkerd)
+• HashiCorp suite (Vault, Consul)
+• Chaos engineering experience
+• AWS or Kubernetes certifications
+
+Tech Stack: AWS, Docker, Kubernetes, Terraform, Ansible, Jenkins, Prometheus, Grafana, Python, Bash, Linux

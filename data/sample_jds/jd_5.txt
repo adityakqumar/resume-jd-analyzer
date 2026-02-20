@@ -1,0 +1,26 @@
+Senior Backend Engineer — PaymentsPro
+
+About the Role:
+Build and scale our payment processing infrastructure. Design high-throughput, reliable backend systems.
+
+Requirements:
+• 4+ years of backend engineering experience
+• Strong proficiency in Java or Go
+• Experience with Spring Boot and microservices patterns
+• Deep knowledge of PostgreSQL and query optimization
+• Experience with event-driven architectures (Apache Kafka, RabbitMQ)
+• Knowledge of caching solutions (Redis, Memcached)
+• Experience with gRPC and REST API design
+• Understanding of distributed systems concepts (CAP theorem, eventual consistency)
+• Experience with Docker and Kubernetes
+• Familiarity with cloud platforms (AWS preferred)
+• Strong understanding of security best practices for financial systems
+
+Nice to Have:
+• Experience with Elasticsearch for search functionality
+• Knowledge of GraphQL
+• Experience with Cassandra or DynamoDB
+• Performance profiling and optimization experience
+• Experience with service mesh architectures
+
+Tech Stack: Java, Spring Boot, PostgreSQL, Kafka, Redis, Docker, Kubernetes, AWS, gRPC, Elasticsearch

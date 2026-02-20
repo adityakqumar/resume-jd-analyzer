@@ -1,0 +1,26 @@
+Senior Full-Stack Developer — TechVista Inc
+
+About the Role:
+We are looking for an experienced Full-Stack Developer to join our product engineering team. You will be responsible for designing, building, and maintaining scalable web applications from front to back.
+
+Requirements:
+• 5+ years of experience in full-stack web development
+• Strong proficiency in Python (Django or FastAPI) and JavaScript/TypeScript
+• Experience with React or Next.js for frontend development
+• Solid understanding of RESTful API design and microservices architecture
+• Experience with PostgreSQL or MySQL databases
+• Proficiency in Docker and container orchestration (Kubernetes preferred)
+• Experience with cloud platforms (AWS or GCP)
+• Strong knowledge of CI/CD pipelines (GitHub Actions, Jenkins)
+• Understanding of caching strategies (Redis)
+• Experience with Agile/Scrum methodologies
+• Strong problem-solving skills and attention to detail
+
+Nice to Have:
+• Experience with GraphQL
+• Knowledge of message queues (Kafka, RabbitMQ)
+• Familiarity with Terraform or Infrastructure as Code
+• Experience with monitoring tools (Prometheus, Grafana)
+• Knowledge of serverless architectures (AWS Lambda)
+
+Tech Stack: Python, TypeScript, React, Next.js, FastAPI, PostgreSQL, Redis, Docker, Kubernetes, AWS, GitHub Actions

@@ -1,0 +1,37 @@
+RAHUL VERMA
+DevOps Engineer
+Email: rahul.verma@example.com | Location: Bangalore, India
+
+SUMMARY
+DevOps engineer with 3+ years specializing in cloud infrastructure, containerization, and automation. Expert in AWS, Kubernetes, and Infrastructure as Code.
+
+EXPERIENCE
+
+DevOps Engineer — CloudScale Systems (Feb 2021 – Present)
+• Managed production Kubernetes clusters handling 50+ microservices with 99.9% uptime
+• Implemented Infrastructure as Code using Terraform and Ansible, reducing provisioning time by 70%
+• Built monitoring stack using Prometheus, Grafana, and Datadog for real-time alerting
+• Designed disaster recovery strategy with cross-region replication on AWS
+• Automated security scanning in CI/CD using SonarQube and Trivy
+
+Site Reliability Engineer — TechHub (Aug 2019 – Jan 2021)
+• Maintained Linux servers and automated deployments using Jenkins and GitLab CI
+• Reduced infrastructure costs by 30% through right-sizing and spot instance strategies
+• Implemented log aggregation using ELK stack (Elasticsearch, Logstash, Kibana)
+• Created runbooks and incident response procedures
+
+SKILLS
+Cloud: AWS (EC2, ECS, EKS, Lambda, S3, RDS, CloudFormation), GCP
+Containers: Docker, Kubernetes, Helm, Istio
+IaC: Terraform, Ansible, CloudFormation
+CI/CD: Jenkins, GitLab CI, GitHub Actions, ArgoCD
+Monitoring: Prometheus, Grafana, Datadog, ELK Stack
+Languages: Python, Bash, Go
+OS: Linux (Ubuntu, CentOS), Unix
+
+CERTIFICATIONS
+• AWS Solutions Architect Professional
+• Certified Kubernetes Administrator (CKA)
+
+EDUCATION
+B.Tech IT — BITS Pilani (2015–2019)

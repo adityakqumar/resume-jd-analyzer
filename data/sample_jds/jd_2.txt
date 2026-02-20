@@ -1,0 +1,26 @@
+Machine Learning Engineer — AI Research Corp
+
+About the Role:
+Join our ML team to build, deploy, and optimize machine learning models at scale. Work on cutting-edge NLP and computer vision problems.
+
+Requirements:
+• 3+ years experience in ML/Data Science roles
+• Strong Python programming skills
+• Deep expertise in TensorFlow or PyTorch
+• Experience with NLP (transformers, BERT, GPT, LLMs)
+• Knowledge of computer vision (OpenCV, CNNs)
+• Experience with scikit-learn, XGBoost, LightGBM
+• Strong foundation in statistics and mathematics
+• Experience with MLOps — model deployment, monitoring, A/B testing
+• Familiarity with cloud ML platforms (AWS SageMaker, GCP Vertex AI)
+• Experience with data pipelines (Apache Spark, Airflow)
+• Proficiency in SQL and NoSQL databases
+
+Nice to Have:
+• Experience with LangChain or LlamaIndex for RAG applications
+• Knowledge of Kubernetes and Docker for model serving
+• Experience with distributed training
+• Published research papers in ML/AI conferences
+• Experience with Snowflake or Databricks
+
+Tech Stack: Python, TensorFlow, PyTorch, scikit-learn, Docker, Kubernetes, AWS, Spark, Airflow, PostgreSQL

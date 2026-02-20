@@ -1,0 +1,39 @@
+PRIYA SHARMA
+Data Scientist
+Email: priya.sharma@example.com | GitHub: github.com/priyasharma
+
+SUMMARY
+Data scientist with 4 years of experience in machine learning, deep learning, and NLP. Skilled in building end-to-end ML pipelines using Python, TensorFlow, and cloud platforms. Published researcher in NLP.
+
+EXPERIENCE
+
+Senior Data Scientist — AI Labs Inc (Mar 2022 – Present)
+• Built a customer churn prediction model using XGBoost achieving 92% accuracy and saving $2M annually
+• Developed NLP pipeline for sentiment analysis using transformers and spaCy, processing 1M+ reviews daily
+• Designed MLOps workflow using MLflow, Docker, and AWS SageMaker for model deployment
+• Led A/B testing framework that increased conversion rates by 15%
+
+Data Scientist — DataDriven Co (Jul 2020 – Feb 2022)
+• Created recommendation engine using collaborative filtering and deep learning, improving CTR by 25%
+• Built data pipelines using Apache Spark and Airflow processing 50TB+ of data monthly
+• Implemented computer vision model using OpenCV and PyTorch for defect detection in manufacturing
+• Conducted feature engineering reducing model training time by 40%
+
+Data Analyst — Analytics Firm (Jun 2019 – Jun 2020)
+• Analyzed customer behavior patterns using pandas, numpy, and SQL
+• Created interactive dashboards using Tableau and Power BI
+• Performed statistical analysis and hypothesis testing
+
+SKILLS
+Languages: Python, R, SQL
+ML/AI: TensorFlow, PyTorch, scikit-learn, XGBoost, OpenCV, spaCy, Hugging Face, NLP, Deep Learning
+Data: pandas, numpy, Apache Spark, Airflow, SQL, Snowflake
+Cloud: AWS, SageMaker, Docker, MLflow
+Tools: Git, Jupyter, Tableau
+
+EDUCATION
+M.Tech Data Science — IISc Bangalore (2017–2019) | CGPA: 9.2/10
+B.Tech CS — NIT Trichy (2013–2017) | CGPA: 8.5/10
+
+PUBLICATIONS
+• "Attention-based Sentiment Analysis for Indian Languages" — ACL 2021

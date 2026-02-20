@@ -1,0 +1,22 @@
+{
+  "resume_1": {
+    "skills": ["python", "javascript", "typescript", "sql", "react", "next.js", "django", "flask", "fastapi", "express", "postgresql", "mongodb", "redis", "mysql", "aws", "docker", "kubernetes", "github actions", "terraform", "ci/cd", "git", "jira", "postman", "figma", "jwt", "oauth", "microservices", "rest"],
+    "expected_matches": ["full-stack", "React", "FastAPI", "PostgreSQL", "Docker", "Kubernetes", "AWS", "CI/CD", "Redis"]
+  },
+  "resume_2": {
+    "skills": ["python", "r", "sql", "tensorflow", "pytorch", "scikit-learn", "xgboost", "opencv", "spacy", "huggingface", "nlp", "deep learning", "pandas", "numpy", "spark", "airflow", "snowflake", "aws", "docker", "git", "machine learning", "data science", "computer vision"],
+    "expected_matches": ["machine learning", "TensorFlow", "PyTorch", "NLP", "XGBoost", "Spark", "Airflow", "Docker", "AWS"]
+  },
+  "resume_3": {
+    "skills": ["aws", "gcp", "docker", "kubernetes", "terraform", "ansible", "jenkins", "gitlab ci", "github actions", "prometheus", "grafana", "datadog", "python", "bash", "go", "linux", "helm", "elasticsearch", "ci/cd", "nginx"],
+    "expected_matches": ["AWS", "Docker", "Kubernetes", "Terraform", "Ansible", "Jenkins", "Prometheus", "Grafana", "Linux"]
+  },
+  "resume_4": {
+    "skills": ["javascript", "typescript", "html", "css", "python", "react", "next.js", "vue", "svelte", "angular", "sass", "tailwind", "tailwindcss", "bootstrap", "jest", "cypress", "playwright", "webpack", "vite", "git", "figma"],
+    "expected_matches": ["React", "TypeScript", "Next.js", "Tailwind", "Jest", "Cypress", "Playwright", "Figma"]
+  },
+  "resume_5": {
+    "skills": ["java", "python", "go", "sql", "spring boot", "postgresql", "mysql", "redis", "elasticsearch", "mongodb", "cassandra", "kafka", "rabbitmq", "aws", "docker", "kubernetes", "rest", "grpc", "graphql", "git", "jenkins", "datadog", "microservices"],
+    "expected_matches": ["Java", "Spring Boot", "PostgreSQL", "Kafka", "Redis", "Docker", "Kubernetes", "gRPC", "Elasticsearch"]
+  }
+}

@@ -1,0 +1,556 @@
+{
+  "num_pairs": 5,
+  "avg_skill_precision": 0.7942,
+  "avg_skill_recall": 0.9646,
+  "avg_skill_f1": 0.8702,
+  "avg_retrieval_similarity": 0.0631,
+  "avg_ndcg": 0.9739,
+  "avg_hit_rate": 1.0,
+  "total_eval_time_seconds": 19.06,
+  "avg_pair_latency_seconds": 3.812,
+  "per_pair": [
+    {
+      "pair_name": "resume_1",
+      "resume_file": "data/sample_resumes/resume_1.txt",
+      "jd_file": "data/sample_jds/jd_1.txt",
+      "skill_extraction": {
+        "precision": 0.8182,
+        "recall": 0.9643,
+        "f1": 0.8852,
+        "true_positives": [
+          "aws",
+          "ci/cd",
+          "django",
+          "docker",
+          "express",
+          "fastapi",
+          "figma",
+          "flask",
+          "git",
+          "github actions",
+          "javascript",
+          "jira",
+          "jwt",
+          "kubernetes",
+          "microservices",
+          "mongodb",
+          "mysql",
+          "next.js",
+          "oauth",
+          "postgresql",
+          "postman",
+          "python",
+          "react",
+          "redis",
+          "sql",
+          "terraform",
+          "typescript"
+        ],
+        "false_positives": [
+          "authentication",
+          "devops",
+          "github",
+          "pytest",
+          "react.js",
+          "restful"
+        ],
+        "false_negatives": [
+          "rest"
+        ],
+        "extracted_count": 33,
+        "expected_count": 28
+      },
+      "retrieval": {
+        "num_jd_requirements": 11,
+        "num_resume_chunks": 5,
+        "avg_similarity": 0.0332,
+        "hit_rate": 1.0,
+        "ndcg_at_k": 1.0,
+        "per_requirement": [
+          {
+            "query": "Senior Full-Stack Developer \u2014 TechVista Inc",
+            "num_retrieved": 5,
+            "avg_similarity": 0.0232,
+            "top_score": 0.1161
+          },
+          {
+            "query": "About the Role:",
+            "num_retrieved": 5,
+            "avg_similarity": 0.0,
+            "top_score": 0.0
+          },
+          {
+            "query": "We are looking for an experienced Full-Stack Developer to join our product engineering team",
+            "num_retrieved": 5,
+            "avg_similarity": 0.0262,
+            "top_score": 0.1308
+          },
+          {
+            "query": ". You will be responsible for designing, building, and maintaining scalable web applications from front to back.",
+            "num_retrieved": 5,
+            "avg_similarity": 0.0,
+            "top_score": 0.0
+          },
+          {
+            "query": "Requirements:\n\u2022 5+ years of experience in full-stack web development\n\u2022 Strong proficiency in Python (Django or FastAPI) ",
+            "num_retrieved": 5,
+            "avg_similarity": 0.0344,
+            "top_score": 0.1719
+          },
+          {
+            "query": "\u2022 Experience with React or Next.js for frontend development\n\u2022 Solid understanding of RESTful API design and microservice",
+            "num_retrieved": 5,
+            "avg_similarity": 0.1487,
+            "top_score": 0.4561
+          },
+          {
+            "query": "\u2022 Proficiency in Docker and container orchestration (Kubernetes preferred)\n\u2022 Experience with cloud platforms (AWS or GCP",
+            "num_retrieved": 5,
+            "avg_similarity": 0.0,
+            "top_score": 0.0
+          },
+          {
+            "query": "\u2022 Understanding of caching strategies (Redis)\n\u2022 Experience with Agile/Scrum methodologies\n\u2022 Strong problem-solving skill",
+            "num_retrieved": 5,
+            "avg_similarity": 0.0,
+            "top_score": 0.0
+          },
+          {
+            "query": "Nice to Have:\n\u2022 Experience with GraphQL\n\u2022 Knowledge of message queues (Kafka, RabbitMQ)\n\u2022 Familiarity with Terraform or ",
+            "num_retrieved": 5,
+            "avg_similarity": 0.0128,
+            "top_score": 0.0639
+          },
+          {
+            "query": "\u2022 Experience with monitoring tools (Prometheus, Grafana)\n\u2022 Knowledge of serverless architectures (AWS Lambda)",
+            "num_retrieved": 5,
+            "avg_similarity": 0.0,
+            "top_score": 0.0
+          },
+          {
+            "query": "Tech Stack: Python, TypeScript, React, Next.js, FastAPI, PostgreSQL, Redis, Docker, Kubernetes, AWS, GitHub Actions",
+            "num_retrieved": 5,
+            "avg_similarity": 0.1199,
+            "top_score": 0.2238
+          }
+        ]
+      },
+      "eval_latency_seconds": 7.574
+    },
+    {
+      "pair_name": "resume_2",
+      "resume_file": "data/sample_resumes/resume_2.txt",
+      "jd_file": "data/sample_jds/jd_2.txt",
+      "skill_extraction": {
+        "precision": 0.7857,
+        "recall": 0.9565,
+        "f1": 0.8627,
+        "true_positives": [
+          "airflow",
+          "aws",
+          "computer vision",
+          "data science",
+          "deep learning",
+          "docker",
+          "git",
+          "machine learning",
+          "nlp",
+          "numpy",
+          "opencv",
+          "pandas",
+          "python",
+          "pytorch",
+          "r",
+          "scikit-learn",
+          "snowflake",
+          "spacy",
+          "spark",
+          "sql",
+          "tensorflow",
+          "xgboost"
+        ],
+        "false_positives": [
+          "apache",
+          "feature engineering",
+          "github",
+          "mlops",
+          "model deployment",
+          "transformers"
+        ],
+        "false_negatives": [
+          "huggingface"
+        ],
+        "extracted_count": 28,
+        "expected_count": 23
+      },
+      "retrieval": {
+        "num_jd_requirements": 8,
+        "num_resume_chunks": 5,
+        "avg_similarity": 0.019,
+        "hit_rate": 1.0,
+        "ndcg_at_k": 1.0,
+        "per_requirement": [
+          {
+            "query": "Machine Learning Engineer \u2014 AI Research Corp\n\nAbout the Role:\nJoin our ML team to build, deploy, and optimize machine le",
+            "num_retrieved": 5,
+            "avg_similarity": 0.0455,
+            "top_score": 0.2258
+          },
+          {
+            "query": "Requirements:\n\u2022 3+ years experience in ML/Data Science roles\n\u2022 Strong Python programming skills\n\u2022 Deep expertise in Tens",
+            "num_retrieved": 5,
+            "avg_similarity": 0.0189,
+            "top_score": 0.0943
+          },
+          {
+            "query": "\u2022 Knowledge of computer vision (OpenCV, CNNs)\n\u2022 Experience with scikit-learn, XGBoost, LightGBM\n\u2022 Strong foundation in s",
+            "num_retrieved": 5,
+            "avg_similarity": 0.0,
+            "top_score": 0.0
+          },
+          {
+            "query": "\u2022 Experience with MLOps \u2014 model deployment, monitoring, A/B testing\n\u2022 Familiarity with cloud ML platforms (AWS SageMaker",
+            "num_retrieved": 5,
+            "avg_similarity": 0.0638,
+            "top_score": 0.2234
+          },
+          {
+            "query": "\u2022 Proficiency in SQL and NoSQL databases",
+            "num_retrieved": 5,
+            "avg_similarity": 0.0,
+            "top_score": 0.0
+          },
+          {
+            "query": "Nice to Have:\n\u2022 Experience with LangChain or LlamaIndex for RAG applications\n\u2022 Knowledge of Kubernetes and Docker for mo",
+            "num_retrieved": 5,
+            "avg_similarity": 0.0,
+            "top_score": 0.0
+          },
+          {
+            "query": "\u2022 Published research papers in ML/AI conferences\n\u2022 Experience with Snowflake or Databricks",
+            "num_retrieved": 5,
+            "avg_similarity": 0.0101,
+            "top_score": 0.0503
+          },
+          {
+            "query": "Tech Stack: Python, TensorFlow, PyTorch, scikit-learn, Docker, Kubernetes, AWS, Spark, Airflow, PostgreSQL",
+            "num_retrieved": 5,
+            "avg_similarity": 0.0137,
+            "top_score": 0.0683
+          }
+        ]
+      },
+      "eval_latency_seconds": 2.859
+    },
+    {
+      "pair_name": "resume_3",
+      "resume_file": "data/sample_resumes/resume_3.txt",
+      "jd_file": "data/sample_jds/jd_3.txt",
+      "skill_extraction": {
+        "precision": 0.7308,
+        "recall": 0.95,
+        "f1": 0.8261,
+        "true_positives": [
+          "ansible",
+          "aws",
+          "bash",
+          "ci/cd",
+          "datadog",
+          "docker",
+          "elasticsearch",
+          "gcp",
+          "github actions",
+          "gitlab ci",
+          "go",
+          "grafana",
+          "helm",
+          "jenkins",
+          "kubernetes",
+          "linux",
+          "prometheus",
+          "python",
+          "terraform"
+        ],
+        "false_positives": [
+          "devops",
+          "github",
+          "gitlab",
+          "lambda",
+          "microservices",
+          "security",
+          "unix"
+        ],
+        "false_negatives": [
+          "nginx"
+        ],
+        "extracted_count": 26,
+        "expected_count": 20
+      },
+      "retrieval": {
+        "num_jd_requirements": 8,
+        "num_resume_chunks": 4,
+        "avg_similarity": 0.1299,
+        "hit_rate": 1.0,
+        "ndcg_at_k": 0.8697,
+        "per_requirement": [
+          {
+            "query": "Cloud DevOps Engineer \u2014 ScaleUp Technologies",
+            "num_retrieved": 4,
+            "avg_similarity": 0.0598,
+            "top_score": 0.2292
+          },
+          {
+            "query": "About the Role:\nWe need a DevOps engineer to manage and scale our cloud infrastructure. You'll work on automation, monit",
+            "num_retrieved": 4,
+            "avg_similarity": 0.1321,
+            "top_score": 0.1965
+          },
+          {
+            "query": "Requirements:\n\u2022 3+ years of DevOps/SRE experience\n\u2022 Expert-level AWS knowledge (EC2, ECS, EKS, Lambda, S3, RDS, CloudFor",
+            "num_retrieved": 4,
+            "avg_similarity": 0.1898,
+            "top_score": 0.465
+          },
+          {
+            "query": "\u2022 Proficiency in Infrastructure as Code (Terraform, Ansible)\n\u2022 Experience building CI/CD pipelines (Jenkins, GitLab CI, ",
+            "num_retrieved": 4,
+            "avg_similarity": 0.0975,
+            "top_score": 0.3383
+          },
+          {
+            "query": "\u2022 Experience with monitoring and alerting (Prometheus, Grafana, Datadog)\n\u2022 Scripting skills in Python and Bash\n\u2022 Underst",
+            "num_retrieved": 4,
+            "avg_similarity": 0.028,
+            "top_score": 0.112
+          },
+          {
+            "query": "\u2022 Experience with log management (ELK Stack or equivalent)",
+            "num_retrieved": 4,
+            "avg_similarity": 0.0871,
+            "top_score": 0.3484
+          },
+          {
+            "query": "Nice to Have:\n\u2022 GCP or Azure experience\n\u2022 Service mesh experience (Istio, Linkerd)\n\u2022 HashiCorp suite (Vault, Consul)\n\u2022 C",
+            "num_retrieved": 4,
+            "avg_similarity": 0.171,
+            "top_score": 0.4919
+          },
+          {
+            "query": "Tech Stack: AWS, Docker, Kubernetes, Terraform, Ansible, Jenkins, Prometheus, Grafana, Python, Bash, Linux",
+            "num_retrieved": 4,
+            "avg_similarity": 0.2739,
+            "top_score": 0.5811
+          }
+        ]
+      },
+      "eval_latency_seconds": 2.813
+    },
+    {
+      "pair_name": "resume_4",
+      "resume_file": "data/sample_resumes/resume_4.txt",
+      "jd_file": "data/sample_jds/jd_4.txt",
+      "skill_extraction": {
+        "precision": 0.8696,
+        "recall": 0.9524,
+        "f1": 0.9091,
+        "true_positives": [
+          "angular",
+          "bootstrap",
+          "css",
+          "cypress",
+          "figma",
+          "git",
+          "html",
+          "javascript",
+          "jest",
+          "next.js",
+          "playwright",
+          "python",
+          "react",
+          "sass",
+          "svelte",
+          "tailwind",
+          "typescript",
+          "vite",
+          "vue",
+          "webpack"
+        ],
+        "false_positives": [
+          "babel",
+          "postman",
+          "vue.js"
+        ],
+        "false_negatives": [
+          "tailwindcss"
+        ],
+        "extracted_count": 23,
+        "expected_count": 21
+      },
+      "retrieval": {
+        "num_jd_requirements": 8,
+        "num_resume_chunks": 5,
+        "avg_similarity": 0.0759,
+        "hit_rate": 1.0,
+        "ndcg_at_k": 1.0,
+        "per_requirement": [
+          {
+            "query": "Senior Frontend Engineer \u2014 DesignForward\n\nAbout the Role:\nLead frontend development for our SaaS platform. Build beautif",
+            "num_retrieved": 5,
+            "avg_similarity": 0.0301,
+            "top_score": 0.1393
+          },
+          {
+            "query": "Requirements:\n\u2022 4+ years of frontend development experience\n\u2022 Expert in React and TypeScript\n\u2022 Experience with Next.js (",
+            "num_retrieved": 5,
+            "avg_similarity": 0.1316,
+            "top_score": 0.5057
+          },
+          {
+            "query": "\u2022 Experience with state management (Redux, Zustand, Context API)\n\u2022 Knowledge of CSS-in-JS solutions (styled-components, ",
+            "num_retrieved": 5,
+            "avg_similarity": 0.0741,
+            "top_score": 0.1985
+          },
+          {
+            "query": "\u2022 Experience with testing frameworks (Jest, Cypress, Playwright)\n\u2022 Understanding of Web Accessibility (WCAG) standards\n\u2022",
+            "num_retrieved": 5,
+            "avg_similarity": 0.0295,
+            "top_score": 0.1473
+          },
+          {
+            "query": "\u2022 Experience with build tools (Webpack, Vite)\n\u2022 Familiarity with design tools (Figma)",
+            "num_retrieved": 5,
+            "avg_similarity": 0.0995,
+            "top_score": 0.3168
+          },
+          {
+            "query": "Nice to Have:\n\u2022 Experience with Vue.js or Svelte\n\u2022 Knowledge of animation libraries (Framer Motion, GSAP)\n\u2022 GraphQL expe",
+            "num_retrieved": 5,
+            "avg_similarity": 0.0535,
+            "top_score": 0.142
+          },
+          {
+            "query": "\u2022 Backend experience (Node.js, Python)",
+            "num_retrieved": 5,
+            "avg_similarity": 0.0,
+            "top_score": 0.0
+          },
+          {
+            "query": "Tech Stack: React, TypeScript, Next.js, Tailwind CSS, Jest, Cypress, Playwright, Webpack, Vite, Figma",
+            "num_retrieved": 5,
+            "avg_similarity": 0.1892,
+            "top_score": 0.4641
+          }
+        ]
+      },
+      "eval_latency_seconds": 3.054
+    },
+    {
+      "pair_name": "resume_5",
+      "resume_file": "data/sample_resumes/resume_5.txt",
+      "jd_file": "data/sample_jds/jd_5.txt",
+      "skill_extraction": {
+        "precision": 0.7667,
+        "recall": 1.0,
+        "f1": 0.8679,
+        "true_positives": [
+          "aws",
+          "cassandra",
+          "datadog",
+          "docker",
+          "elasticsearch",
+          "git",
+          "go",
+          "graphql",
+          "grpc",
+          "java",
+          "jenkins",
+          "kafka",
+          "kubernetes",
+          "microservices",
+          "mongodb",
+          "mysql",
+          "postgresql",
+          "python",
+          "rabbitmq",
+          "redis",
+          "rest",
+          "spring boot",
+          "sql"
+        ],
+        "false_positives": [
+          "apache",
+          "distributed systems",
+          "event-driven",
+          "github",
+          "restful",
+          "spring",
+          "system design"
+        ],
+        "false_negatives": [],
+        "extracted_count": 30,
+        "expected_count": 23
+      },
+      "retrieval": {
+        "num_jd_requirements": 8,
+        "num_resume_chunks": 5,
+        "avg_similarity": 0.0575,
+        "hit_rate": 1.0,
+        "ndcg_at_k": 1.0,
+        "per_requirement": [
+          {
+            "query": "Senior Backend Engineer \u2014 PaymentsPro\n\nAbout the Role:\nBuild and scale our payment processing infrastructure. Design hig",
+            "num_retrieved": 5,
+            "avg_similarity": 0.0317,
+            "top_score": 0.1586
+          },
+          {
+            "query": "Requirements:\n\u2022 4+ years of backend engineering experience\n\u2022 Strong proficiency in Java or Go\n\u2022 Experience with Spring B",
+            "num_retrieved": 5,
+            "avg_similarity": 0.0347,
+            "top_score": 0.1107
+          },
+          {
+            "query": "\u2022 Deep knowledge of PostgreSQL and query optimization\n\u2022 Experience with event-driven architectures (Apache Kafka, Rabbit",
+            "num_retrieved": 5,
+            "avg_similarity": 0.0853,
+            "top_score": 0.2784
+          },
+          {
+            "query": "\u2022 Experience with gRPC and REST API design\n\u2022 Understanding of distributed systems concepts (CAP theorem, eventual consis",
+            "num_retrieved": 5,
+            "avg_similarity": 0.0,
+            "top_score": 0.0
+          },
+          {
+            "query": "\u2022 Familiarity with cloud platforms (AWS preferred)\n\u2022 Strong understanding of security best practices for financial syste",
+            "num_retrieved": 5,
+            "avg_similarity": 0.0,
+            "top_score": 0.0
+          },
+          {
+            "query": "Nice to Have:\n\u2022 Experience with Elasticsearch for search functionality\n\u2022 Knowledge of GraphQL\n\u2022 Experience with Cassandr",
+            "num_retrieved": 5,
+            "avg_similarity": 0.0946,
+            "top_score": 0.2484
+          },
+          {
+            "query": "\u2022 Experience with service mesh architectures",
+            "num_retrieved": 5,
+            "avg_similarity": 0.0135,
+            "top_score": 0.0674
+          },
+          {
+            "query": "Tech Stack: Java, Spring Boot, PostgreSQL, Kafka, Redis, Docker, Kubernetes, AWS, gRPC, Elasticsearch",
+            "num_retrieved": 5,
+            "avg_similarity": 0.2002,
+            "top_score": 0.532
+          }
+        ]
+      },
+      "eval_latency_seconds": 2.759
+    }
+  ],
+  "passed": false,
+  "verdict": "FAIL: Retrieval similarity (0.063) < 0.2"
+}
